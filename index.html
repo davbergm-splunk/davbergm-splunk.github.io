@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dave Bergman — Splunk Sales Engineer. Custom visualizations, demo apps, health-data platform, and homelab projects.">
+    <meta name="theme-color" content="#0b0f17">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta property="og:title" content="Dave Bergman — Project Portfolio">
+    <meta property="og:description" content="Splunk custom visualizations, demo apps, health intelligence platform, and homelab.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://davbergm-splunk.github.io/">
+
+    <title>Dave Bergman — Project Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230b0f17'/%3E%3Ctext x='50' y='66' font-family='ui-monospace,monospace' font-size='52' font-weight='700' text-anchor='middle' fill='%23f5a524'%3E%E2%9C%BA%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <a class="skip-link" href="#projects">Skip to projects</a>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true">&#10038;</span>
+                <div class="brand-text">
+                    <h1>Dave Bergman</h1>
+                    <p class="brand-sub">Sales Engineer &middot; Splunk &middot; UK&amp;I</p>
+                </div>
+            </div>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="https://github.com/davbergm-splunk" rel="noopener noreferrer">GitHub &rarr;</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Portfolio &middot; <span class="mono">davbergm-splunk.github.io</span></p>
+                <h2>I build customer demos, custom visualizations, and the platforms that hold them up.</h2>
+                <p class="lede">
+                    Splunk Dashboard Studio v2 vizs, Canvas 2D AMD modules, themed customer demo apps,
+                    a personal health-intelligence platform on Splunk Enterprise, and a homelab that runs all of it.
+                    Most repos below are private &mdash; this page is the public index.
+                </p>
+                <div class="hero-stats" role="list">
+                    <div class="stat" role="listitem">
+                        <span class="stat-num">49</span>
+                        <span class="stat-label">custom vizs registered</span>
+                    </div>
+                    <div class="stat" role="listitem">
+                        <span class="stat-num">11</span>
+                        <span class="stat-label">repos in this index</span>
+                    </div>
+                    <div class="stat" role="listitem">
+                        <span class="stat-num">7,300+</span>
+                        <span class="stat-label">UCs in fenre catalogue</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <header class="section-header">
+                    <h3>Active projects</h3>
+                    <p>Currently maintained. Most are private repos containing customer or homelab content.</p>
+                </header>
+
+                <div class="card-grid">
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/Splunk">Splunk</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-lang">JavaScript</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Splunk monorepo &mdash; apps, custom visualizations, demos, tools, and deployment.
+                            49 Canvas-2D vizs registered, 31 Cursor agent skills, a Podman-based local Splunk,
+                            and the harness that builds them all.
+                        </p>
+                        <ul class="tech">
+                            <li>Splunk 10.2</li>
+                            <li>SimpleXML + Studio v2</li>
+                            <li>Canvas 2D AMD</li>
+                            <li>webpack</li>
+                            <li>Podman</li>
+                        </ul>
+                    </article>
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/UNLOX">UNLOX</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-lang">JavaScript / Swift</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            T2D health intelligence platform. Splunk Enterprise app (CGM, sleep, CPAP, vascular,
+                            Garmin via Apple Health) plus a SwiftUI iOS 17+ companion with a Glucose widget and
+                            Live Activity that pushes to HEC over a pinned URLSession.
+                        </p>
+                        <ul class="tech">
+                            <li>Splunk app</li>
+                            <li>SwiftUI</li>
+                            <li>HealthKit</li>
+                            <li>HEC</li>
+                            <li>SPL</li>
+                        </ul>
+                    </article>
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/Sword">Sword</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-lang">Python</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            SSE Renewables &amp; Splunk T-Shirt Co demo apps, dashboards, custom visualizations,
+                            and the documentation that ships with them. Customer-specific demo collateral &mdash;
+                            built from <code>makeresults</code> SPL, zero real data.
+                        </p>
+                        <ul class="tech">
+                            <li>Splunk demo app</li>
+                            <li>Dashboard Studio v2</li>
+                            <li>python-pptx</li>
+                            <li>makeresults</li>
+                        </ul>
+                    </article>
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/webex-task-tracker">webex-task-tracker</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-lang">JavaScript</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Webex Task Tracker &mdash; Kanban board running as a Webex Embedded App. Drag-and-drop
+                            columns, per-space persistence, OAuth-scoped to the meeting.
+                        </p>
+                        <ul class="tech">
+                            <li>Webex Embedded Apps</li>
+                            <li>Kanban</li>
+                            <li>OAuth</li>
+                        </ul>
+                    </article>
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/davbergm_splunk">davbergm_splunk</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-meta">Umbrella</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            The top-level monorepo umbrella. Routes between <code>Splunk/</code>, <code>UNLOX/</code>,
+                            <code>Homelab/</code>, <code>Splunk-Vista/</code>, and customer deliverables. Hosts the
+                            workspace-wide Cursor rules, agent skills index, and shared tooling.
+                        </p>
+                        <ul class="tech">
+                            <li>Monorepo</li>
+                            <li>Cursor skills</li>
+                            <li>AGENTS.md</li>
+                            <li>Homelab docs</li>
+                        </ul>
+                    </article>
+
+                    <article class="card" data-status="active">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/open_source">open_source</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-active">Active</span>
+                                <span class="pill pill-meta">Staging</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Staging area for projects being mirrored to the <code>DaveBergman</code> personal
+                            GitHub account. Sanitised, license-checked, and stripped of work-account references
+                            before mirroring out.
+                        </p>
+                        <ul class="tech">
+                            <li>Mirror staging</li>
+                            <li>License hygiene</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="projects projects-archived">
+            <div class="container">
+                <header class="section-header">
+                    <h3>Archived projects</h3>
+                    <p>Read-only. Kept for history &mdash; content has been consolidated into the monorepos above.</p>
+                </header>
+
+                <div class="card-grid">
+
+                    <article class="card card-archived" data-status="archived">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/splunk-bot">splunk-bot</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-public">Public</span>
+                                <span class="pill pill-archived">Archived</span>
+                                <span class="pill pill-lang">Shell</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Retro terminal-themed Splunk audit bot &mdash; CRT green phosphor dashboard for platform
+                            health scoring. The only public repo in this index. Its
+                            <a href="https://davbergm-splunk.github.io/splunk-bot/">own Pages site</a>
+                            keeps the terminal aesthetic.
+                        </p>
+                        <ul class="tech">
+                            <li>Shell</li>
+                            <li>Splunk REST</li>
+                            <li>CRT theme</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-archived" data-status="archived">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/splunk-custom-vizs">splunk-custom-vizs</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-archived">Archived</span>
+                                <span class="pill pill-lang">HTML</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Original home of the Canvas 2D AMD custom visualizations. Folded into the
+                            <code>Splunk/</code> monorepo.
+                        </p>
+                        <ul class="tech">
+                            <li>AMD</li>
+                            <li>Canvas 2D</li>
+                            <li>Splunk viz framework</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-archived" data-status="archived">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/demos">demos</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-archived">Archived</span>
+                                <span class="pill pill-lang">JavaScript</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Standalone Splunk custom visualization demo apps. Self-contained &mdash; no personal
+                            mirrors. Replaced by <code>Splunk/demos/</code>.
+                        </p>
+                        <ul class="tech">
+                            <li>Splunk apps</li>
+                            <li>Demo data</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-archived" data-status="archived">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/jlr-network-ops">jlr-network-ops</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-archived">Archived</span>
+                                <span class="pill pill-lang">JavaScript</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            JLR Network Ops &mdash; composite Splunk visualization app. Demo built for a UK
+                            automotive customer's NOC story.
+                        </p>
+                        <ul class="tech">
+                            <li>Composite viz</li>
+                            <li>Network ops</li>
+                        </ul>
+                    </article>
+
+                    <article class="card card-archived" data-status="archived">
+                        <header class="card-head">
+                            <h4><a href="https://github.com/davbergm-splunk/unlox-health">unlox-health</a></h4>
+                            <div class="pills">
+                                <span class="pill pill-private">Private</span>
+                                <span class="pill pill-archived">Archived</span>
+                                <span class="pill pill-lang">JavaScript</span>
+                            </div>
+                        </header>
+                        <p class="card-desc">
+                            Original UNLOX repo before consolidation. Lives on as
+                            <a href="https://github.com/davbergm-splunk/UNLOX">UNLOX</a>.
+                        </p>
+                        <ul class="tech">
+                            <li>Predecessor</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div>
+                        <h3>About this page</h3>
+                        <p>
+                            This is the public index for my GitHub work. Most repos behind these cards are
+                            private &mdash; they contain customer demo collateral, homelab security notes, or
+                            personal health-data schemas. Clicking through to a private repo will show a 404
+                            if you're not on the access list.
+                        </p>
+                        <p>
+                            The site itself is hand-rolled HTML and CSS. No tracking, no JavaScript, no
+                            Jekyll &mdash; see the
+                            <a href="https://github.com/davbergm-splunk/davbergm-splunk.github.io">source</a>.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Stack I work in</h3>
+                        <ul class="stack-list">
+                            <li><strong>Splunk Enterprise</strong> &mdash; apps, dashboards (SimpleXML + Studio v2), custom vizs, SPL, performance audits</li>
+                            <li><strong>Custom visualizations</strong> &mdash; Canvas 2D AMD (49 registered) + Studio v2 React presets</li>
+                            <li><strong>Demo platform</strong> &mdash; themed customer demos with python-pptx talk tracks, <code>makeresults</code> SPL, narrative audits</li>
+                            <li><strong>Health data</strong> &mdash; HealthKit, HEC ingestion, CGM/sleep/vascular dashboards</li>
+                            <li><strong>Homelab</strong> &mdash; am06 / m700 / rpi5, SSH-driven ops, Podman, MCP servers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                <a href="https://github.com/davbergm-splunk">github.com/davbergm-splunk</a>
+                &middot; Built with hand-rolled HTML and CSS
+                &middot; Hosted on GitHub Pages
+            </p>
+            <p class="muted small">
+                Customer names appearing in repo descriptions are public Splunk customer references or
+                anonymised demo personas. No customer data lives in any of these repos.
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
